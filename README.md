@@ -10,4 +10,5 @@ I build web applications from pixels to databases. I care about clean code, thou
 - 🐛 Currently: Fixing bugs I swear I didn't create
 
 Let's build something cool.
+[![Starred on StarSwap](https://www.fenriryt.me/badge/khalidabdifetah9)](https://www.fenriryt.me/u/khalidabdifetah9?ref=badge)
 
