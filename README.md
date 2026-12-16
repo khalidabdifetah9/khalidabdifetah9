@@ -1,6 +1,6 @@
  Hey, I'm Kalid 👋
 
-Full-Stack Developer | UI/UX Enthusiast
+Full Stack Developer & figma UI/UX designer
 
 I build web applications from pixels to databases. I care about clean code, thoughtful design, and making every click do something.
 
